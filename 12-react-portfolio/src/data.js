@@ -1,6 +1,6 @@
 // Apni saari details yahin badlo, baaki code ko chhedne ki zaroorat nahi
 export const profile = {
-  name: "Lakshya Pratap Singh",
+  name: "Dhruv",
   role: "Full Stack Developer",
   tagline: "Main web apps banata hoon jo fast, simple aur useful ho.",
   about:
